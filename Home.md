@@ -4,6 +4,6 @@ This is a tutorial that can be found at https://scottlilly.com/learn-c-by-buildi
 
 I've loved MUD's since the early days of web games.  Before you ask, Yes, I'm oldish.
 
-[Future Improvements]
+
 
 
