@@ -39,8 +39,3 @@ Magic of the mind
 Conjurer, studier of magic and forces of the unknown
 
 
-
-
-### Magic
-
-## Abilities
