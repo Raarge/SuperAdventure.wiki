@@ -38,10 +38,6 @@ Magic of the mind
 
 Conjurer, studier of magic and forces of the unknown
 
-## Experiance / Leveling System Overhaul
-
-Remove current system for leveling.  This will require a guild master or skills master for leveling purposes.
-
 ### Guilds
 
 Build Guilds for each class as they are created.  Also as towns are added add other guild halls.  Each hall has a Guild master who can speak and level players.
