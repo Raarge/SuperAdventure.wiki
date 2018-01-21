@@ -5,10 +5,10 @@ This is a tutorial that can be found at https://scottlilly.com/learn-c-by-buildi
 I've loved MUD's since the early days of web games.  Before you ask, Yes, I'm oldish.
 
 **Current Status:**
-About to start Lesson 17.1
+About to start Lesson 19.4 1/21/18
 
 **Current Outlook:**
-Still enjoying the tutorial.  Lots of stuff added to Superadventure.cs and player.cs tonight
+Enjoyable tutorial.  Lots of refactoring added to Superadventure.cs and player.cs tonight.  Improved leveling and recalculating stats 1/21/18
 
 **Current Plans:**
 I am adding pages of things I would like to add at some point to this.  
